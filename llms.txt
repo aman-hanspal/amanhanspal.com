@@ -20,6 +20,12 @@ Aman Hanspal works on multimodal AI, retrieval-augmented generation, computer vi
 - [Note-It](https://github.com/aman-hanspal/Note-It): Desktop learning agent that creates structured Notion notes from educational videos.
 - [Pinterest Scraper](https://github.com/aman-hanspal/pinterest-scraper): Open-source Python package for searching and downloading Pinterest images.
 
+## Research
+
+- [Towards Reliable Text-Based Video Search: Evaluating Open-Vocabulary Detectors and VLM Verification](https://github.com/aman-hanspal/towards-reliable-text-based-video-search): First-author paper with Dr. Gargi Phadke and Dr. Aditi Chhabria, under review at the Journal of Big Data (Springer). Code on [Zenodo](https://zenodo.org/records/23598400).
+- Verifying Open-Vocabulary Detections for Video Search (in progress): Second paper with Dr. Gargi Phadke, comparing an MLX LoRA-fine-tuned verifier with a training-free contrastive check against lookalike classes.
+- Indian patent application 202321037263: System and Method to Enhance Security using AR Smart Glasses.
+
 ## Writing and Research
 
 - [A Guide to Speaker Diarization](https://medium.com/@amanhanspal05/guide-to-speaker-diarization-86e000ad1837): Practical introduction to identifying who spoke when.
