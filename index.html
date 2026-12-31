@@ -445,7 +445,7 @@
           <div class="sec-label"><span class="c">//</span> projects</div>
           <h2 class="sec-title">Selected Projects</h2>
         </div>
-        <div class="sec-note">12 projects · 4 domains</div>
+        <div class="sec-note">14 projects · 4 domains</div>
       </div>
 
       <div class="filters" id="filters" role="group" aria-label="Filter projects by category" style="margin-bottom:6px;">
@@ -457,6 +457,12 @@
       </div>
 
       <div class="grid" id="grid">
+        <article class="proj" data-cat="machine-learning">
+          <div class="proj-top"><h3>Dubbing Studio</h3><span class="badge">Beta</span></div>
+          <p>Dub any face, in their own voice. Upload a video or paste a link, pick a speaker, and re-dub their speech into any of <b>12 Indian languages</b> with a cloned voice and lip-synced mouth movements. It does editable speaker-labelled transcripts, face detection matched to speakers, line-by-line timing fit, and dubs the full video or selected lines with the credit cost shown first.</p>
+          <ul class="stack"><li>Sync lipsync</li><li>ElevenLabs</li><li>Gemini</li><li>FastAPI</li><li>Modal</li><li>Next.js</li><li>Postgres</li><li>S3</li></ul>
+          <div class="proj-links"><a href="https://dubbing-studio-website.vercel.app/" target="_blank" rel="noopener">Website ↗</a><a href="https://dubbing-studio-website.vercel.app/demos/punjabi-full-dub.mp4" target="_blank" rel="noopener">Demo ↗</a></div>
+        </article>
         <article class="proj" data-cat="machine-learning">
           <div class="proj-top"><h3>Singing Voice Synthesis</h3><span class="badge">featured</span></div>
           <p>DiffSinger pipeline for an Ogilvy × Cadbury campaign that reached <b>14,000+ users</b> at Christmas 2024. Phoneme alignment, variance modeling, and acoustic synthesis on a 3-hour custom dataset, with real-time inference on AWS Lambda.</p>
@@ -477,6 +483,12 @@
           <div class="proj-links"><a href="https://github.com/aman-hanspal/VisionQuery" target="_blank" rel="noopener">GitHub ↗</a></div>
         </article>
 
+        <article class="proj" data-cat="engineering">
+          <div class="proj-top"><h3>MacMan</h3><span class="badge">macOS app</span></div>
+          <p>A menu bar system monitor for Apple Silicon Macs, built with Arjun Sharma. A plain-language status line sits on top of live CPU, GPU, memory, heat, power, battery, network and disk numbers. Quick actions quit heavy apps or clear dev caches, and developer tools show ports, Docker containers, ML processes and Claude Code activity. A small mascot pops up when something needs attention.</p>
+          <ul class="stack"><li>macOS</li><li>Apple Silicon</li><li>Menu bar app</li><li>System metrics</li></ul>
+          <div class="proj-links"><a href="https://mac-man.vercel.app/" target="_blank" rel="noopener">Website ↗</a><a href="https://github.com/aman-hanspal/MacMan-Release/releases/latest" target="_blank" rel="noopener">Download ↗</a></div>
+        </article>
         <article class="proj" data-cat="engineering">
           <div class="proj-top"><h3>SIGGRAPH 2025 RAG Search</h3></div>
           <p>Full-stack RAG over 11,000+ SIGGRAPH paper chunks. Hybrid retrieval (semantic + BM25), Cohere re-ranking, cited LLM answers, and real-time SSE streaming.</p>
@@ -789,7 +801,7 @@
     experience:function(){return '<span class="am">RAIT, DY Patil University</span> · Navi Mumbai · Jul 2026 – present\nResearch Assistant\n  › reliable text-based video search · paper under review (Springer)\n\n<span class="am">Aeos Labs</span> · Bengaluru · May 2024 – Jan 2026\nGenerative AI Researcher\n  › multimodal pipelines: image, video, speech, automation\n  › PoCs across RAG, speech synthesis, document intelligence\n  › business requirements → deployable production systems';},
     skills:function(){return '<span class="k">languages</span>  python · javascript · typescript · sql · html · css\n<span class="k">backend</span>    fastapi · rest apis · celery · redis\n<span class="k">ai/ml/cv</span>   langchain · langgraph · llamaindex · flux · sdxl · diffsinger · comfyui · lora · yolo-world · ocr\n<span class="k">frontend</span>   react · next.js · vite · electron\n<span class="k">cloud</span>      aws · replicate · modal · docker · git · vercel';},
     contact:function(){return 'email  → <a href="mailto:amanhanspal05@yahoo.com">amanhanspal05@yahoo.com</a> | <a href="mailto:a.hanspal2002@gmail.com">a.hanspal2002@gmail.com</a>\nphone  → <a href="tel:+919326766074">+91 93267 66074</a>\nresume → <a href="'+links.resume+'" target="_blank" rel="noopener">drive.google.com ↗</a>';},
-    ls:function(){return 'machine-learning/   <span class="mut"># voice synth · faceswap</span>\ncomputer-vision/    <span class="mut"># open-vocab video search</span>\nengineering/        <span class="mut"># rag · video search · ocr · oss</span>\ndiffusion-models/   <span class="mut"># films · image gen · loras</span>\n\n<span class="mut">12 projects across 4 domains — scroll to #projects ↓</span>\n<span class="mut">+ 2 hackathon builds → </span><span class="k">goto hackathons</span>';}
+    ls:function(){return 'machine-learning/   <span class="mut"># dubbing · voice synth · faceswap</span>\ncomputer-vision/    <span class="mut"># open-vocab video search</span>\nengineering/        <span class="mut"># macos app · rag · video search · ocr · oss</span>\ndiffusion-models/   <span class="mut"># films · image gen · loras</span>\n\n<span class="mut">14 projects across 4 domains — scroll to #projects ↓</span>\n<span class="mut">+ 2 hackathon builds → </span><span class="k">goto hackathons</span>';}
   };
   commands.projects=commands.ls;
   commands.bio=commands.whoami;

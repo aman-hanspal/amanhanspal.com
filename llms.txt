@@ -11,6 +11,8 @@ Aman Hanspal works on multimodal AI, retrieval-augmented generation, computer vi
 
 ## Selected Projects
 
+- [Dubbing Studio](https://dubbing-studio-website.vercel.app/): Video dubbing tool that re-dubs a chosen speaker into 12 Indian languages with a cloned voice and lip-sync (Sync, ElevenLabs, Modal). In beta.
+- [MacMan](https://mac-man.vercel.app/): Menu bar system monitor for Apple Silicon Macs, built with Arjun Sharma.
 - [Clip-It](https://github.com/aman-hanspal/Clip-IT): Local-first multimodal video search using OpenCLIP, Whisper, LanceDB, FastAPI, React, and Electron.
 - [VisionQuery](https://github.com/aman-hanspal/VisionQuery): Natural-language video search using YOLO-World open-vocabulary detection.
 - [SIGGRAPH 2025 RAG Search](https://github.com/aman-hanspal/siggraph-rag-aim): Hybrid retrieval and cited LLM answers over SIGGRAPH papers.
