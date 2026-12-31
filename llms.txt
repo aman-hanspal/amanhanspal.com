@@ -6,7 +6,10 @@ Aman Hanspal works on multimodal AI, retrieval-augmented generation, computer vi
 
 ## Primary Resources
 
-- [Portfolio](https://amanhanspal.com/): Experience, projects, skills, education, recognition, and contact information.
+- [Home](https://amanhanspal.com/): About, news and contact.
+- [Publications](https://amanhanspal.com/publications/): Papers and patents.
+- [Projects](https://amanhanspal.com/portfolio/): Project write-ups.
+- [CV](https://amanhanspal.com/cv/): Experience, education and skills.
 - [Resume](https://drive.google.com/file/d/1wINAcyV1whwqEWHD_ZSB-vKGnm0FFn9p/view?usp=drive_link): Professional resume.
 
 ## Selected Projects

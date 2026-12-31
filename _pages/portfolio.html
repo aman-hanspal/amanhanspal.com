@@ -1,0 +1,16 @@
+---
+layout: archive
+title: "Projects"
+permalink: /portfolio/
+author_profile: true
+---
+
+{% include base_path %}
+
+<p>Things I've built: my own products, research code, and client work at Aeos Labs. Click any project for the full write-up.</p>
+
+
+{% for post in site.portfolio %}
+  {% include archive-single.html %}
+{% endfor %}
+

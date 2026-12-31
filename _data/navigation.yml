@@ -1,0 +1,10 @@
+# Order of links in the site's top menu.
+main:
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Projects"
+    url: /portfolio/
+
+  - title: "CV"
+    url: /cv/
