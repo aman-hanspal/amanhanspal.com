@@ -30,6 +30,7 @@
   .item{padding:16px 0;border-bottom:1px solid var(--line)}
   .top{display:flex;justify-content:space-between;gap:18px;align-items:baseline}
   .top h3{font-size:1rem;font-weight:600;margin:0;line-height:1.45}
+  .tag{display:inline-block;font-size:.7rem;font-weight:500;letter-spacing:.02em;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-left:8px;vertical-align:2px;white-space:nowrap}
   .top .when{color:var(--muted);font-size:.88rem;white-space:nowrap}
   .meta{color:var(--muted);font-size:.9rem;margin:2px 0 6px}
   .item p{margin:0;color:var(--soft);font-size:.96rem}
@@ -38,7 +39,7 @@
   .pts li::marker{color:#a3a3a3}
   .item .lk{margin-top:6px;font-size:.88rem}
   .item .lk a{margin-right:14px}
-  dl{margin:10px 0 0;display:grid;grid-template-columns:150px 1fr;gap:8px 18px;font-size:.95rem}
+  dl{margin:10px 0 0;display:grid;grid-template-columns:170px 1fr;gap:8px 18px;font-size:.95rem}
   dt{color:var(--muted)}
   dd{margin:0;color:var(--soft)}
   .plain{margin:12px 0 0;color:var(--soft)}
@@ -68,7 +69,7 @@
     </div>
   </header>
 
-  <p class="intro">I turn AI research into working products, mostly in video understanding, speech and document AI. I'm currently a Research Assistant at RAIT, DY Patil University, working on reliable text-based video search.</p>
+  <p class="intro">I build AI systems that hold up outside the notebook: document AI, retrieval, speech and video, taken from first experiment to deployed product. I'm currently a Research Assistant at RAIT, DY Patil University, researching how to make text-based video search reliable.</p>
 
   <h2>Work</h2>
   <div class="item">
@@ -127,7 +128,34 @@
 
   <h2>Projects</h2>
   <div class="item">
-    <div class="top"><h3>Dubbing Studio</h3><span class="when">2026</span></div>
+    <div class="top"><h3>Industrial PDF Parser<span class="tag">AI Engineering</span></h3><span class="when">2025</span></div>
+    <ul class="pts">
+      <li>Turns scanned, digital and mixed industrial catalogues into structured product data for search and RAG.</li>
+      <li>Detects page type, extracts with PyMuPDF, and reads text, tables and product images with Qwen3-VL.</li>
+      <li>Chose Qwen3-VL after benchmarking Gemini 2.5 Flash, Reducto and GLM-4.6V on OCR quality, image accuracy, stability and cost.</li>
+      <li>Validates every record and processes files in parallel with Celery and Redis, with retries and rate limiting.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="top"><h3>Enterprise RAG · Tata Motors<span class="tag">AI Engineering</span></h3><span class="when">2025</span></div>
+    <ul class="pts">
+      <li>Proof of concept for querying internal documents in natural language.</li>
+      <li>Hybrid BM25 and dense retrieval in Qdrant, with re-ranking before generation.</li>
+      <li>Answer quality measured with RAGAS-style evaluation instead of spot checks.</li>
+    </ul>
+    <div class="lk"><a href="https://github.com/aman-hanspal/tata-advanced-rag">GitHub</a></div>
+  </div>
+  <div class="item">
+    <div class="top"><h3>SIGGRAPH 2025 RAG Search<span class="tag">AI Engineering</span></h3><span class="when">2026</span></div>
+    <ul class="pts">
+      <li>Search across SIGGRAPH 2025 papers and get answers with citations, streamed live.</li>
+      <li>Hybrid semantic and BM25 retrieval over 11,000+ chunks, with Cohere re-ranking.</li>
+      <li>Next.js and FastAPI, with server-sent events for streaming.</li>
+    </ul>
+    <div class="lk"><a href="https://github.com/aman-hanspal/siggraph-rag-aim">GitHub</a></div>
+  </div>
+  <div class="item">
+    <div class="top"><h3>Dubbing Studio<span class="tag">Product</span></h3><span class="when">2026</span></div>
     <ul class="pts">
       <li>Dubs one chosen person in a video into English or 12 Indian languages, in their own cloned voice, with lip-synced mouth movements.</li>
       <li>Speaker-labelled transcripts, with faces detected and matched to each speaker.</li>
@@ -137,26 +165,7 @@
     <div class="lk"><a href="https://dubbing-studio-website.vercel.app/">Website</a><a href="https://dubbing-studio-website.vercel.app/demos/punjabi-full-dub.mp4">Demo</a></div>
   </div>
   <div class="item">
-    <div class="top"><h3>MacMan</h3><span class="when">2026</span></div>
-    <ul class="pts">
-      <li>Menu bar system monitor for Apple Silicon Macs, built with Arjun Sharma.</li>
-      <li>Says in plain language what is slowing the Mac down, with CPU, GPU, memory, heat, power, battery, network and disk in detail.</li>
-      <li>One-click fixes such as quitting heavy apps and clearing developer caches.</li>
-      <li>Developer tools for listening ports, Docker containers and ML processes.</li>
-    </ul>
-    <div class="lk"><a href="https://mac-man.vercel.app/">Website</a><a href="https://github.com/aman-hanspal/MacMan-Release/releases/latest">Download</a></div>
-  </div>
-  <div class="item">
-    <div class="top"><h3>Clip-It</h3><span class="when">2026</span></div>
-    <ul class="pts">
-      <li>On-device video search for editors: search footage in plain language and export timestamped clips.</li>
-      <li>Fuses transcript (BGE) and keyframe (OpenCLIP) retrieval for each video.</li>
-      <li>Chat answers must cite the footage, and an evaluation harness keeps clip suggestions off until top-3 accuracy reaches 0.70.</li>
-    </ul>
-    <div class="lk"><a href="https://github.com/aman-hanspal/Clip-IT">GitHub</a></div>
-  </div>
-  <div class="item">
-    <div class="top"><h3>Singing Voice Synthesis · Cadbury × Ogilvy</h3><span class="when">2024</span></div>
+    <div class="top"><h3>Singing Voice Synthesis · Cadbury × Ogilvy<span class="tag">ML Engineering</span></h3><span class="when">2024</span></div>
     <ul class="pts">
       <li>DiffSinger pipeline behind a personalised Christmas-carol campaign that reached 14,000+ users.</li>
       <li>Prepared a 3-hour singing dataset with phoneme alignment.</li>
@@ -165,7 +174,34 @@
     <div class="lk"><a href="https://www.youtube.com/watch?v=OnFYqAF0mlI">Watch</a><a href="https://drive.google.com/drive/folders/1YrqfZ-Rq8T0uzVB5fnk8ZhH-h19ERHKG">Samples</a></div>
   </div>
   <div class="item">
-    <div class="top"><h3>Speech-to-Speech · JioStar</h3></div>
+    <div class="top"><h3>MacMan<span class="tag">Product</span></h3><span class="when">2026</span></div>
+    <ul class="pts">
+      <li>Menu bar system monitor for Apple Silicon Macs, built with Arjun Sharma.</li>
+      <li>Says in plain language what is slowing the Mac down, with CPU, GPU, memory, heat, power, battery, network and disk in detail.</li>
+      <li>One-click fixes such as quitting heavy apps and clearing developer caches, plus tools for ports, Docker and ML processes.</li>
+    </ul>
+    <div class="lk"><a href="https://mac-man.vercel.app/">Website</a><a href="https://github.com/aman-hanspal/MacMan-Release/releases/latest">Download</a></div>
+  </div>
+  <div class="item">
+    <div class="top"><h3>VisionQuery<span class="tag">Research</span></h3><span class="when">2026</span></div>
+    <ul class="pts">
+      <li>Natural-language search over live webcam feeds and uploaded videos, with no manual tagging or retraining.</li>
+      <li>YOLO-World v2 open-vocabulary detection behind FastAPI, with a Next.js front end.</li>
+      <li>Tested with 44 backend and 10 frontend tests, and the starting point for my first paper.</li>
+    </ul>
+    <div class="lk"><a href="https://github.com/aman-hanspal/VisionQuery">GitHub</a></div>
+  </div>
+  <div class="item">
+    <div class="top"><h3>Clip-It<span class="tag">Product</span></h3><span class="when">2026</span></div>
+    <ul class="pts">
+      <li>On-device video search for editors: search footage in plain language and export timestamped clips.</li>
+      <li>Fuses transcript (BGE) and keyframe (OpenCLIP) retrieval for each video.</li>
+      <li>An evaluation harness keeps clip suggestions off until top-3 accuracy reaches 0.70.</li>
+    </ul>
+    <div class="lk"><a href="https://github.com/aman-hanspal/Clip-IT">GitHub</a></div>
+  </div>
+  <div class="item">
+    <div class="top"><h3>Speech-to-Speech · JioStar<span class="tag">ML Engineering</span></h3></div>
     <ul class="pts">
       <li>R&amp;D on converting English speech into Indian regional languages.</li>
       <li>Benchmarked pipelines for latency, speed and accuracy in a technical report.</li>
@@ -174,21 +210,50 @@
     <div class="lk"><a href="https://github.com/aman-hanspal/speech-to-speech">GitHub</a></div>
   </div>
   <div class="item">
-    <div class="top"><h3>Industrial PDF Parser</h3><span class="when">2025</span></div>
+    <div class="top"><h3>ReVision AI<span class="tag">AI Engineering</span></h3><span class="when">2026</span></div>
     <ul class="pts">
-      <li>Turns scanned, digital and mixed industrial catalogues into structured product data for search and RAG.</li>
-      <li>Extracts pages with PyMuPDF and Qwen3-VL, chosen after benchmarking Gemini 2.5 Flash, Reducto and GLM-4.6V.</li>
-      <li>Validates the output and processes files in parallel with Celery and Redis.</li>
+      <li>Agent that turns a lecture video into a study pack from one prompt: clips, an explainer video, flashcards and summaries.</li>
+      <li>GPT-4o tool loop with live progress, FLUX visuals, TTS narration and auto-captions, grounded with VideoDB search.</li>
+      <li>Built for VideoDB's Global Media Intelligence Hackathon.</li>
     </ul>
+    <div class="lk"><a href="https://drive.google.com/file/d/1o6sipIScJKFJ6rTXLmSf0b-EBMGHguEn/view?usp=sharing">Demo</a><a href="https://github.com/aman-hanspal/ReVision-AI">GitHub</a></div>
   </div>
   <div class="item">
-    <div class="top"><h3>Enterprise RAG · Tata Motors</h3><span class="when">2025</span></div>
+    <div class="top"><h3>Note·It<span class="tag">AI Engineering</span></h3><span class="when">2026</span></div>
     <ul class="pts">
-      <li>Proof of concept for querying internal documents in natural language.</li>
-      <li>Hybrid BM25 and dense retrieval in Qdrant, with re-ranking.</li>
-      <li>Answer quality measured with RAGAS-style evaluation.</li>
+      <li>Desktop agent that watches educational videos with you and writes structured notes into Notion.</li>
+      <li>Electron overlay capturing screen and audio through VideoDB, with multimodal indexing.</li>
+      <li>Built for the VideoDB Global Online Hackathon.</li>
     </ul>
-    <div class="lk"><a href="https://github.com/aman-hanspal/tata-advanced-rag">GitHub</a></div>
+    <div class="lk"><a href="https://www.loom.com/share/6c3953bdf60a4a9fa93e24ca4b044db5">Demo</a><a href="https://github.com/aman-hanspal/Note-It">GitHub</a></div>
+  </div>
+
+  <h2>Generative AI &amp; Fine-Tuning</h2>
+  <div class="item">
+    <div class="top"><h3>Face-Swap Pipeline · Amazon Prime Video India<span class="tag">Generative AI</span></h3><span class="when">2025</span></div>
+    <ul class="pts">
+      <li>FaceFusion workflow driven by a per-segment JSON config, applied frame-accurately and stitched with ffmpeg.</li>
+      <li>Deployed on Replicate and Modal for a Prime Video India campaign.</li>
+    </ul>
+    <div class="lk"><a href="https://github.com/aman-hanspal/facefusion/tree/config">GitHub</a><a href="https://www.youtube.com/watch?v=eASTnhwjPx4">Watch</a></div>
+  </div>
+  <div class="item">
+    <div class="top"><h3>AI Films · JioHotstar × Lenovo, SMFG<span class="tag">Generative AI</span></h3><span class="when">2025</span></div>
+    <ul class="pts">
+      <li>Brave New Art for JioHotstar × Lenovo, billed as India's first fully AI-generated short film, produced end to end.</li>
+      <li>A Mother's Day film for SMFG India Credit.</li>
+      <li>FLUX, Midjourney, Runway, Kling AI, Hunyuan and ComfyUI.</li>
+    </ul>
+    <div class="lk"><a href="https://www.youtube.com/watch?v=clZ-R9BRIK4">Brave New Art</a><a href="https://www.instagram.com/p/DJf1RLhOMXr/">SMFG film</a></div>
+  </div>
+  <div class="item">
+    <div class="top"><h3>Image Model Fine-Tuning · LoRAs<span class="tag">Generative AI</span></h3><span class="when">2024–2026</span></div>
+    <ul class="pts">
+      <li>Fine-tuned FLUX, SDXL and SD 3.5 LoRAs with Kohya_SS for film, portrait and product styles.</li>
+      <li>Used in client creative work, including a festive campaign for Aashirvaad.</li>
+      <li>Models published on CivitAI; ComfyUI workflows and training configs on GitHub.</li>
+    </ul>
+    <div class="lk"><a href="https://civitai.com/user/hanspaa2017108">CivitAI</a><a href="https://civitai.com/models/1762356">Film LUT</a><a href="https://civitai.com/models/437984/meta-quest-3">Meta Quest 3</a><a href="https://github.com/aman-hanspal/ComfyUI-Workflows">ComfyUI workflows</a><a href="https://github.com/aman-hanspal/Diffusion-LoRAs">LoRAs</a></div>
   </div>
   <p class="plain" style="font-size:.93rem"><a href="https://github.com/aman-hanspal">More projects on GitHub</a></p>
 
@@ -203,15 +268,19 @@
 
   <h2>Skills</h2>
   <dl>
-    <dt>ML and AI</dt><dd>PyTorch, YOLO-World, Qwen3-VL, LoRA fine-tuning, MLX, DiffSinger, FLUX, SDXL, ComfyUI</dd>
+    <dt>Languages</dt><dd>Python, TypeScript</dd>
+    <dt>Machine learning</dt><dd>PyTorch, LoRA fine-tuning, MLX, model evaluation and benchmarking</dd>
+    <dt>Computer vision</dt><dd>YOLO-World, OpenCLIP, Qwen3-VL, vision-language models, document OCR</dd>
+    <dt>Speech and audio</dt><dd>ElevenLabs, Whisper, Pyannote, DiffSinger, OpenAI Realtime API</dd>
     <dt>LLMs and retrieval</dt><dd>LangChain, LangGraph, LlamaIndex, Qdrant, RAGAS</dd>
-    <dt>Backend</dt><dd>Python, FastAPI, Celery, Redis</dd>
-    <dt>Frontend</dt><dd>TypeScript, React, Next.js, Electron</dd>
-    <dt>Cloud</dt><dd>AWS, Modal, Replicate, Docker, Vercel</dd>
+    <dt>Generative media</dt><dd>FLUX, SDXL, ComfyUI, Kohya_SS</dd>
+    <dt>Backend</dt><dd>FastAPI, Celery, Redis, Postgres</dd>
+    <dt>Frontend</dt><dd>React, Next.js, Electron</dd>
+    <dt>Cloud and deployment</dt><dd>AWS, Modal, Replicate, Docker, Vercel</dd>
   </dl>
 
   <h2>Looking for</h2>
-  <p class="plain">AI/ML engineering roles where I build real systems: applied AI, multimodal and computer vision, speech, and LLMs. Remote, or in Mumbai. <a href="mailto:a.hanspal2002@gmail.com">Get in touch</a>.</p>
+  <p class="plain">AI/ML engineering roles building production systems in document AI, retrieval, computer vision, speech and LLM applications. Open to remote roles or based in Mumbai. <a href="mailto:a.hanspal2002@gmail.com">Get in touch</a>.</p>
 
   <h2>Education</h2>
   <div class="item">
