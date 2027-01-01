@@ -1,45 +1,41 @@
 # Aman Hanspal
 
-> Official portfolio of Aman Hanspal, an AI/ML Engineer based in Mumbai, India, building generative AI systems across image, video, audio, and language.
+> Personal site of Aman Hanspal, an AI/ML engineer based in Mumbai, India, working on video understanding, speech and document AI.
 
-Aman Hanspal works on multimodal AI, retrieval-augmented generation, computer vision, speech systems, diffusion models, document intelligence, and production-oriented AI engineering. He was a Generative AI Researcher at Aeos Labs from May 2024 to January 2026.
+Aman Hanspal is a Research Assistant at Ramrao Adik Institute of Technology (RAIT), DY Patil University, working with Dr. Gargi Phadke on reliable text-based video search. From May 2024 to January 2026 he was a Generative AI Researcher at Aeos Labs, Bengaluru, building speech, retrieval, document AI, and image and video systems for clients including Cadbury × Ogilvy, Tata Motors, JioStar and Amazon Prime Video India.
 
 ## Primary Resources
 
-- [Portfolio](https://amanhanspal.com/): Experience, projects, skills, education, recognition, and contact information.
+- [Website](https://amanhanspal.com/): Work, research, projects, skills and contact.
 - [Resume](https://drive.google.com/file/d/1wINAcyV1whwqEWHD_ZSB-vKGnm0FFn9p/view?usp=drive_link): Professional resume.
-
-## Selected Projects
-
-- [Dubbing Studio](https://dubbing-studio-website.vercel.app/): Video dubbing tool that re-dubs a chosen speaker into 12 Indian languages with a cloned voice and lip-sync (Sync, ElevenLabs, Modal). In beta.
-- [MacMan](https://mac-man.vercel.app/): Menu bar system monitor for Apple Silicon Macs, built with Arjun Sharma.
-- [Clip-It](https://github.com/aman-hanspal/Clip-IT): Local-first multimodal video search using OpenCLIP, Whisper, LanceDB, FastAPI, React, and Electron.
-- [VisionQuery](https://github.com/aman-hanspal/VisionQuery): Natural-language video search using YOLO-World open-vocabulary detection.
-- [SIGGRAPH 2025 RAG Search](https://github.com/aman-hanspal/siggraph-rag-aim): Hybrid retrieval and cited LLM answers over SIGGRAPH papers.
-- [RAG ChatBot for Tata Motors](https://github.com/aman-hanspal/tata-advanced-rag): Enterprise retrieval-augmented generation with hybrid retrieval, reranking, and RAGAS evaluation.
-- [Speech-to-Speech](https://github.com/aman-hanspal/speech-to-speech): English-to-Indian-regional-language speech research and implementation.
-- [ReVision AI](https://github.com/aman-hanspal/ReVision-AI): Agentic study companion that turns lecture videos into grounded study materials.
-- [Note-It](https://github.com/aman-hanspal/Note-It): Desktop learning agent that creates structured Notion notes from educational videos.
-- [Pinterest Scraper](https://github.com/aman-hanspal/pinterest-scraper): Open-source Python package for searching and downloading Pinterest images.
+- [ORCID](https://orcid.org/0009-0003-2772-640X): Research record.
 
 ## Research
 
-- [Towards Reliable Text-Based Video Search: Evaluating Open-Vocabulary Detectors and VLM Verification](https://github.com/aman-hanspal/towards-reliable-text-based-video-search): First-author paper with Dr. Gargi Phadke and Dr. Aditi Chhabria, under review at the Journal of Big Data (Springer). Code on [Zenodo](https://zenodo.org/records/23598400).
-- Verifying Open-Vocabulary Detections for Video Search (in progress): Second paper with Dr. Gargi Phadke, comparing an MLX LoRA-fine-tuned verifier with a training-free contrastive check against lookalike classes.
-- Indian patent application 202321037263: System and Method to Enhance Security using AR Smart Glasses.
+- [Towards Reliable Text-Based Video Search: Evaluating Open-Vocabulary Detectors and VLM Verification](https://zenodo.org/records/23997664): A. Hanspal, G. Phadke, A. Chhabria. Preprint (DOI 10.5281/zenodo.23997664), under review at the Journal of Big Data (Springer). [Code](https://github.com/aman-hanspal/towards-reliable-text-based-video-search), [code archive](https://zenodo.org/records/23598400).
+- Fine-Tuning a Small Vision-Language Model to Reject Lookalike Detections in Video Search: A. Hanspal, G. Phadke. In preparation.
+- Indian patent application 202321037263: System and Method to Enhance Security using AR Smart Glasses. From ThirdEye, First Place at Anveshan 2023 (West Zone).
 
-## Writing and Research
+## Projects
 
-- [A Guide to Speaker Diarization](https://medium.com/@amanhanspal05/guide-to-speaker-diarization-86e000ad1837): Practical introduction to identifying who spoke when.
-- [Medium](https://medium.com/@amanhanspal05): Published writing.
-- [Research Papers](https://github.com/aman-hanspal/research-papers): Paper notes, breakdowns, and implementations.
+- [Dubbing Studio](https://dubbing-studio-website.vercel.app/): Dubs a chosen speaker into English or 12 Indian languages in their own cloned voice, with lip-sync (Sync, ElevenLabs, Gemini, FastAPI on Modal, Next.js).
+- [MacMan](https://mac-man.vercel.app/): Menu bar system monitor for Apple Silicon Macs, built with Arjun Sharma.
+- [Clip-It](https://github.com/aman-hanspal/Clip-IT): On-device multimodal video search for editors (BGE, OpenCLIP, Whisper, LanceDB, Electron).
+- Singing Voice Synthesis for Cadbury × Ogilvy: DiffSinger pipeline for a Christmas campaign that reached 14,000+ users.
+- [Speech-to-Speech for JioStar](https://github.com/aman-hanspal/speech-to-speech): English to Indian regional language speech R&D, shipped on OpenAI's Realtime API.
+- Industrial PDF Parser: Catalogue PDFs to structured product data with PyMuPDF, Qwen3-VL, Celery and Redis.
+- [Enterprise RAG for Tata Motors](https://github.com/aman-hanspal/tata-advanced-rag): Hybrid BM25 and dense retrieval in Qdrant, re-ranking and RAGAS-style evaluation.
+
+## Looking for
+
+AI/ML engineering roles building real systems: applied AI, multimodal and computer vision, speech, and LLMs. Remote, or in Mumbai.
 
 ## Profiles
 
 - [GitHub](https://github.com/aman-hanspal)
 - [LinkedIn](https://www.linkedin.com/in/hanspaa2017108/)
-- [CivitAI](https://civitai.com/user/hanspaa2017108)
-- [X](https://x.com/han__ama)
+- [ORCID](https://orcid.org/0009-0003-2772-640X)
+- [Medium](https://medium.com/@amanhanspal05)
 
 ## Contact
 
