@@ -190,6 +190,12 @@
   }
   .term-body::-webkit-scrollbar{width:8px;}
   .term-body::-webkit-scrollbar-thumb{background:#3a362c;border-radius:8px;}
+  .now-body{min-height:0;max-height:none;overflow:visible;padding:20px 20px 22px;}
+  .now-row{display:grid;grid-template-columns:76px 1fr;gap:12px;padding:6px 0;border-bottom:1px dashed rgba(255,255,255,.07);}
+  .now-row:last-child{border-bottom:none;}
+  .now-row .k{color:var(--term-green);}
+  .now-row b{color:var(--term-fg);font-weight:600;}
+  .now-row a{color:var(--term-green);text-decoration:underline;text-underline-offset:2px;}
   .term-line{white-space:pre-wrap;word-break:break-word;}
   .term-out{color:var(--term-fg);}
   .term-out .k{color:var(--term-green);}
@@ -254,6 +260,7 @@
   .proj[hidden]{display:none;}
 
   /* ---------- skills / two-col ---------- */
+  .more-line{margin:22px 0 0;font-size:.92rem;color:var(--muted);line-height:1.7;}
   .cols{display:grid;grid-template-columns:1fr 1fr;gap:44px;}
   @media(max-width:760px){.cols{grid-template-columns:1fr;gap:30px;}}
   .skill-row{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);}
@@ -303,9 +310,6 @@
       <a href="#work">work</a>
       <a href="#research">research</a>
       <a href="#projects">projects</a>
-      <a href="#hackathons">hackathons</a>
-      <a href="#skills">skills</a>
-      <a href="#writing">writing</a>
       <a href="#contact">contact</a>
       <a href="https://drive.google.com/file/d/1wINAcyV1whwqEWHD_ZSB-vKGnm0FFn9p/view?usp=drive_link" target="_blank" rel="noopener">resume</a>
     </nav>
@@ -336,25 +340,21 @@
         <div class="social">
           <a href="https://github.com/aman-hanspal" target="_blank" rel="noopener">GitHub</a>
           <a href="https://www.linkedin.com/in/hanspaa2017108/" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://medium.com/@amanhanspal05" target="_blank" rel="noopener">Medium</a>
-          <a href="https://x.com/han__ama" target="_blank" rel="noopener">X</a>
-          <a href="https://civitai.com/user/hanspaa2017108" target="_blank" rel="noopener">CivitAI</a>
-          <a href="https://github.com/aman-hanspal/towards-reliable-text-based-video-search" target="_blank" rel="noopener">Research</a>
           <a href="https://drive.google.com/file/d/1wINAcyV1whwqEWHD_ZSB-vKGnm0FFn9p/view?usp=drive_link" target="_blank" rel="noopener">Resume</a>
         </div>
       </div>
 
-      <div class="terminal" id="terminal" role="region" aria-label="Interactive terminal">
+      <div class="terminal now" role="region" aria-label="What I'm doing now">
         <div class="term-bar">
           <span class="term-dot a"></span><span class="term-dot g"></span><span class="term-dot"></span>
-          <span class="term-title">aman@portfolio — ~/</span>
+          <span class="term-title">~/now</span>
         </div>
-        <div class="term-body" id="termBody">
-          <div id="termHistory"></div>
-          <div class="term-inline">
-            <span class="term-prompt">➜&nbsp;~</span>
-            <input id="termInput" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Type a command, for example: help" />
-          </div>
+        <div class="term-body now-body">
+          <div class="now-row"><span class="k">status</span><span>Applying for <b>MS, Fall 2027</b> · open to AI/ML roles</span></div>
+          <div class="now-row"><span class="k">role</span><span>Research Assistant, RAIT · reliable video search</span></div>
+          <div class="now-row"><span class="k">paper</span><span>Under review, <a href="#research">Journal of Big Data</a> (Springer)</span></div>
+          <div class="now-row"><span class="k">shipped</span><span><a href="#projects">Dubbing Studio</a> (beta) · <a href="#projects">MacMan</a> (macOS)</span></div>
+          <div class="now-row"><span class="k">email</span><span><a href="mailto:a.hanspal2002@gmail.com">a.hanspal2002@gmail.com</a></span></div>
         </div>
       </div>
     </div>
@@ -377,9 +377,7 @@
         <div class="body">
           <h3>Research Assistant</h3>
           <ul>
-            <li>Research on reliable text-based video search under Dr. Gargi Phadke.</li>
-            <li>First-authored a paper benchmarking open-vocabulary detectors (YOLO-World v2) with Qwen3-VL verification on OVT-B. It is under review at the Journal of Big Data (Springer).</li>
-            <li>Working on a second paper on verifying detections, using MLX LoRA fine-tuning and a training-free contrastive check.</li>
+            <li>Reliable text-based video search with Dr. Gargi Phadke: one first-author paper under review, a second in progress. <a class="arrow" href="#research">See research</a></li>
           </ul>
           <ul class="stack" style="list-style:none;display:flex;flex-wrap:wrap;gap:5px;padding:0;">
             <li>PyTorch</li><li>YOLO-World</li><li>Qwen3-VL</li><li>MLX</li><li>LaTeX</li>
@@ -394,12 +392,12 @@
         <div class="body">
           <h3>Generative AI Researcher</h3>
           <ul>
-            <li>Built generative AI pipelines across multimodal domains — image, video, speech, and automation.</li>
-            <li>Developed proofs-of-concept spanning RAG, speech synthesis, document intelligence, and enterprise AI workflows.</li>
-            <li>Translated business requirements into deployable systems with production-oriented thinking.</li>
+            <li>Built a singing-voice pipeline for a <b>Cadbury × Ogilvy</b> Christmas campaign that reached <b>14,000+ users</b>.</li>
+            <li>Led speech-to-speech R&amp;D for <b>JioStar</b> and built an enterprise RAG proof of concept for <b>Tata Motors</b>.</li>
+            <li>Shipped a face-swap workflow for an <b>Amazon Prime Video India</b> campaign, and a document-AI parser for industrial catalogues.</li>
           </ul>
           <ul class="stack" style="list-style:none;display:flex;flex-wrap:wrap;gap:5px;padding:0;">
-            <li>Python</li><li>FastAPI</li><li>LangChain</li><li>n8n</li><li>AWS</li><li>Replicate</li>
+            <li>Python</li><li>FastAPI</li><li>LangChain</li><li>AWS</li><li>Modal</li><li>Replicate</li>
           </ul>
         </div>
       </div>
@@ -419,7 +417,7 @@
       <div class="grid">
         <article class="proj">
           <div class="proj-top"><h3>Towards Reliable Text-Based Video Search: Evaluating Open-Vocabulary Detectors and VLM Verification</h3><span class="badge">Under review · Springer</span></div>
-          <p>First author, with Dr. Gargi Phadke and Dr. Aditi Chhabria. Submitted to the <b>Journal of Big Data</b> (Springer) in Oct 2026 and now under editorial review. Done as Research Assistant at DY Patil University, RAIT (Jul 2026 – present). Benchmarks YOLO-World v2 and frame-sampling strategies on OVT-B (1,972 videos) for retrieval quality, latency and compute, and tests Qwen3-VL as a verifier to cut false positives. Fully reproducible on a 4 GB laptop GPU, with frozen test sets and results. Built on <a class="arrow" href="https://github.com/aman-hanspal/VisionQuery" target="_blank" rel="noopener">VisionQuery</a>.</p>
+          <p>First author, with Dr. Gargi Phadke and Dr. Aditi Chhabria. Under review at the <b>Journal of Big Data</b> (Springer). Benchmarks YOLO-World v2 on OVT-B (1,972 videos) for retrieval quality, latency and compute, and tests Qwen3-VL as a verifier to cut false positives. Fully reproducible on a 4 GB laptop GPU.</p>
           <ul class="stack"><li>YOLO-World v2</li><li>Qwen3-VL</li><li>OVT-B</li><li>Benchmarking</li></ul>
           <div class="proj-links"><a href="https://github.com/aman-hanspal/towards-reliable-text-based-video-search" target="_blank" rel="noopener">Paper repo ↗</a><a href="https://zenodo.org/records/23598400" target="_blank" rel="noopener">Code on Zenodo ↗</a><a href="https://github.com/aman-hanspal/VisionQuery" target="_blank" rel="noopener">VisionQuery ↗</a></div>
         </article>
@@ -445,15 +443,7 @@
           <div class="sec-label"><span class="c">//</span> projects</div>
           <h2 class="sec-title">Selected Projects</h2>
         </div>
-        <div class="sec-note">14 projects · 4 domains</div>
-      </div>
-
-      <div class="filters" id="filters" role="group" aria-label="Filter projects by category" style="margin-bottom:6px;">
-        <button class="chip" data-filter="all" aria-pressed="true">all</button>
-        <button class="chip" data-filter="machine-learning" aria-pressed="false">machine learning</button>
-        <button class="chip" data-filter="computer-vision" aria-pressed="false">computer vision</button>
-        <button class="chip" data-filter="engineering" aria-pressed="false">engineering</button>
-        <button class="chip" data-filter="diffusion-models" aria-pressed="false">diffusion models</button>
+        <div class="sec-note">8 selected</div>
       </div>
 
       <div class="grid" id="grid">
@@ -463,26 +453,6 @@
           <ul class="stack"><li>Sync lipsync</li><li>ElevenLabs</li><li>Gemini</li><li>FastAPI</li><li>Modal</li><li>Next.js</li><li>Postgres</li><li>S3</li></ul>
           <div class="proj-links"><a href="https://dubbing-studio-website.vercel.app/" target="_blank" rel="noopener">Website ↗</a><a href="https://dubbing-studio-website.vercel.app/demos/punjabi-full-dub.mp4" target="_blank" rel="noopener">Demo ↗</a></div>
         </article>
-        <article class="proj" data-cat="machine-learning">
-          <div class="proj-top"><h3>Singing Voice Synthesis</h3><span class="badge">featured</span></div>
-          <p>DiffSinger pipeline for an Ogilvy × Cadbury campaign that reached <b>14,000+ users</b> at Christmas 2024. Phoneme alignment, variance modeling, and acoustic synthesis on a 3-hour custom dataset, with real-time inference on AWS Lambda.</p>
-          <ul class="stack"><li>DiffSinger</li><li>OpenUtau</li><li>Python</li><li>AWS</li></ul>
-          <div class="proj-links"><a href="https://drive.google.com/drive/folders/1YrqfZ-Rq8T0uzVB5fnk8ZhH-h19ERHKG" target="_blank" rel="noopener">Sample outputs ↗</a><a href="https://www.youtube.com/watch?v=OnFYqAF0mlI" target="_blank" rel="noopener">Watch ↗</a></div>
-        </article>
-        <article class="proj" data-cat="machine-learning">
-          <div class="proj-top"><h3>FaceFusion on Replicate</h3></div>
-          <p>Deployed FaceFusion for internal and marketing use. Accepts a per-segment JSON faceswap config, applies it frame-accurately, and stitches output with ffmpeg.</p>
-          <ul class="stack"><li>Modal</li><li>Replicate</li><li>ffmpeg</li><li>Python</li></ul>
-          <div class="proj-links"><a href="https://github.com/aman-hanspal/facefusion/tree/config" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.youtube.com/watch?v=eASTnhwjPx4" target="_blank" rel="noopener">Watch ↗</a></div>
-        </article>
-
-        <article class="proj" data-cat="computer-vision">
-          <div class="proj-top"><h3>VisionQuery</h3></div>
-          <p>Natural-language search over video via open-vocabulary detection. Frame sampling + a YOLO-World inference pipeline for dynamic classes with no retraining, exposed through upload/query/timestamp APIs.</p>
-          <ul class="stack"><li>Python</li><li>FastAPI</li><li>YOLO-World</li></ul>
-          <div class="proj-links"><a href="https://github.com/aman-hanspal/VisionQuery" target="_blank" rel="noopener">GitHub ↗</a></div>
-        </article>
-
         <article class="proj" data-cat="engineering">
           <div class="proj-top"><h3>MacMan</h3><span class="badge">macOS app</span></div>
           <p>A menu bar system monitor for Apple Silicon Macs, built with Arjun Sharma. A plain-language status line sits on top of live CPU, GPU, memory, heat, power, battery, network and disk numbers. Quick actions quit heavy apps or clear dev caches, and developer tools show ports, Docker containers, ML processes and Claude Code activity. A small mascot pops up when something needs attention.</p>
@@ -490,22 +460,16 @@
           <div class="proj-links"><a href="https://mac-man.vercel.app/" target="_blank" rel="noopener">Website ↗</a><a href="https://github.com/aman-hanspal/MacMan-Release/releases/latest" target="_blank" rel="noopener">Download ↗</a></div>
         </article>
         <article class="proj" data-cat="engineering">
-          <div class="proj-top"><h3>SIGGRAPH 2025 RAG Search</h3></div>
-          <p>Full-stack RAG over 11,000+ SIGGRAPH paper chunks. Hybrid retrieval (semantic + BM25), Cohere re-ranking, cited LLM answers, and real-time SSE streaming.</p>
-          <ul class="stack"><li>Next.js</li><li>FastAPI</li><li>Qdrant</li><li>OpenRouter</li><li>Cohere</li></ul>
-          <div class="proj-links"><a href="https://github.com/aman-hanspal/siggraph-rag-aim" target="_blank" rel="noopener">GitHub ↗</a></div>
-        </article>
-        <article class="proj" data-cat="engineering">
           <div class="proj-top"><h3>Clip-It</h3></div>
           <p>Local-first multimodal video search for editors. Drop in footage, search in natural language, export timestamped clips — fully on-device. Dual retrieval (BGE transcript + OpenCLIP keyframe vectors) fused per video, evidence-gated chat that rejects uncited answers, and a 30-query eval harness that locks clip suggestions until top-3 accuracy ≥ 0.70.</p>
           <ul class="stack"><li>Electron</li><li>React</li><li>FastAPI</li><li>OpenCLIP</li><li>Whisper</li><li>LanceDB</li><li>Ollama</li></ul>
           <div class="proj-links"><a href="https://github.com/aman-hanspal/Clip-IT" target="_blank" rel="noopener">GitHub ↗</a></div>
         </article>
-        <article class="proj" data-cat="engineering">
-          <div class="proj-top"><h3>RAG ChatBot · Tata Motors</h3></div>
-          <p>Enterprise RAG for querying internal knowledge bases in natural language. Hybrid retrieval (embeddings + BM25), re-ranking, and RAGAS-based quality evaluation.</p>
-          <ul class="stack"><li>LangChain</li><li>LlamaIndex</li><li>RAGAS</li></ul>
-          <div class="proj-links"><a href="https://github.com/aman-hanspal/tata-advanced-rag" target="_blank" rel="noopener">GitHub ↗</a></div>
+        <article class="proj" data-cat="machine-learning">
+          <div class="proj-top"><h3>Singing Voice Synthesis</h3></div>
+          <p>DiffSinger pipeline for an Ogilvy × Cadbury campaign that reached <b>14,000+ users</b> at Christmas 2024. Phoneme alignment, variance modeling, and acoustic synthesis on a 3-hour custom dataset, with real-time inference on AWS Lambda.</p>
+          <ul class="stack"><li>DiffSinger</li><li>OpenUtau</li><li>Python</li><li>AWS</li></ul>
+          <div class="proj-links"><a href="https://drive.google.com/drive/folders/1YrqfZ-Rq8T0uzVB5fnk8ZhH-h19ERHKG" target="_blank" rel="noopener">Sample outputs ↗</a><a href="https://www.youtube.com/watch?v=OnFYqAF0mlI" target="_blank" rel="noopener">Watch ↗</a></div>
         </article>
         <article class="proj" data-cat="engineering">
           <div class="proj-top"><h3>Speech-to-Speech · JioStar</h3></div>
@@ -519,112 +483,19 @@
           <ul class="stack"><li>Python</li><li>PyMuPDF</li><li>Reducto</li><li>Qwen3-VL</li><li>Celery</li><li>Redis</li><li>Supabase</li></ul>
         </article>
         <article class="proj" data-cat="engineering">
-          <div class="proj-top"><h3>Pinterest Scraper</h3></div>
-          <p>Open-source Python package for scraping Pinterest images — search, download, HTML gallery generation, rate-limit handling, and a CLI. Published on PyPI.</p>
-          <ul class="stack"><li>Python</li><li>Playwright</li><li>PyPI</li></ul>
-          <div class="proj-links"><a href="https://pypi.org/project/pinterest-scrapper/" target="_blank" rel="noopener">PyPI ↗</a><a href="https://github.com/aman-hanspal/pinterest-scraper" target="_blank" rel="noopener">GitHub ↗</a></div>
+          <div class="proj-top"><h3>RAG ChatBot · Tata Motors</h3></div>
+          <p>Enterprise RAG for querying internal knowledge bases in natural language. Hybrid retrieval (embeddings + BM25), re-ranking, and RAGAS-based quality evaluation.</p>
+          <ul class="stack"><li>LangChain</li><li>LlamaIndex</li><li>RAGAS</li></ul>
+          <div class="proj-links"><a href="https://github.com/aman-hanspal/tata-advanced-rag" target="_blank" rel="noopener">GitHub ↗</a></div>
         </article>
         <article class="proj" data-cat="diffusion-models">
-          <div class="proj-top"><h3>AI Films &amp; Video</h3><span class="badge">featured</span></div>
+          <div class="proj-top"><h3>AI Films &amp; Video</h3></div>
           <p><b>Brave New Art</b> (JioHotstar × Lenovo) — India's first fully AI-generated short film, produced end-to-end. Plus a Mother's Day film for SMFG India Credit.</p>
           <ul class="stack"><li>FLUX</li><li>Midjourney</li><li>Runway</li><li>Kling AI</li><li>Hunyuan</li><li>ComfyUI</li></ul>
           <div class="proj-links"><a href="https://www.youtube.com/watch?v=clZ-R9BRIK4" target="_blank" rel="noopener">Brave New Art ↗</a><a href="https://www.instagram.com/p/DJf1RLhOMXr/" target="_blank" rel="noopener">SMFG film ↗</a></div>
         </article>
-        <article class="proj" data-cat="diffusion-models">
-          <div class="proj-top"><h3>Image Generation</h3></div>
-          <p>Generated images in varied artistic styles. Fine-tuned FLUX, SDXL, and SD 3.5 LoRAs on Kohya_SS and published models to CivitAI.</p>
-          <ul class="stack"><li>Stable Diffusion</li><li>FLUX</li><li>LoRA</li><li>Dreambooth</li><li>ComfyUI</li><li>A1111</li></ul>
-          <div class="proj-links"><a href="https://civitai.com/user/hanspaa2017108" target="_blank" rel="noopener">CivitAI ↗</a></div>
-        </article>
-        <article class="proj" data-cat="diffusion-models">
-          <div class="proj-top"><h3>Published LoRA Models</h3></div>
-          <p>Fine-tuned and published LoRA models on CivitAI across film, portrait, and product styles.</p>
-          <ul class="stack"><li>SDXL</li><li>FLUX</li><li>Kohya_SS</li><li>ComfyUI</li></ul>
-          <div class="proj-links"><a href="https://civitai.com/models/1762356" target="_blank" rel="noopener">Film LUT ↗</a><a href="https://civitai.com/models/439905/shah-rukh-khan-sdxl-lora" target="_blank" rel="noopener">SRK Portrait ↗</a><a href="https://civitai.com/models/437984/meta-quest-3" target="_blank" rel="noopener">Meta Quest 3 ↗</a></div>
-        </article>
-
       </div>
-    </div>
-  </section>
-
-  <!-- HACKATHONS -->
-  <section id="hackathons">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <div class="sec-label"><span class="c">//</span> hackathons</div>
-          <h2 class="sec-title">Hackathons</h2>
-        </div>
-        <div class="sec-note">2 builds</div>
-      </div>
-      <div class="grid">
-        <article class="proj">
-          <div class="proj-top"><h3>ReVision AI</h3><span class="badge">Jul 2026</span></div>
-          <p>Agentic study companion for VideoDB's "Unlock the Footage" Global Media Intelligence Hackathon. Turns any lecture video into a full study pack — grounded clips, an AI-generated explainer video (FLUX visuals + TTS narration + auto-captions), flashcards, and summaries — from one natural-language prompt. A GPT-4o tool-loop agent picks the tools and streams live progress; optional Telegram delivery.</p>
-          <ul class="stack"><li>VideoDB</li><li>FastAPI</li><li>React</li><li>TypeScript</li><li>GPT-4o</li><li>FLUX</li></ul>
-          <div class="proj-links"><a href="https://drive.google.com/file/d/1o6sipIScJKFJ6rTXLmSf0b-EBMGHguEn/view?usp=sharing" target="_blank" rel="noopener">Demo ↗</a><a href="https://github.com/aman-hanspal/ReVision-AI" target="_blank" rel="noopener">GitHub ↗</a></div>
-        </article>
-        <article class="proj">
-          <div class="proj-top"><h3>Note·It</h3><span class="badge">May 2026</span></div>
-          <p>Desktop learning agent for educational videos (VideoDB Global Online Hackathon). A floating Electron overlay captures screen + audio via VideoDB, indexes streams with multimodal models, and writes structured notes into Notion.</p>
-          <ul class="stack"><li>Electron</li><li>React</li><li>FastAPI</li><li>VideoDB</li><li>Notion</li></ul>
-          <div class="proj-links"><a href="https://www.loom.com/share/6c3953bdf60a4a9fa93e24ca4b044db5" target="_blank" rel="noopener">Demo ↗</a><a href="https://github.com/aman-hanspal/Note-It" target="_blank" rel="noopener">GitHub ↗</a></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section id="skills">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <div class="sec-label"><span class="c">//</span> stack</div>
-          <h2 class="sec-title">Skills</h2>
-        </div>
-      </div>
-      <dl class="skills">
-        <div class="skill-line"><dt>Languages</dt><dd>Python · JavaScript · TypeScript · SQL · HTML · CSS</dd></div>
-        <div class="skill-line"><dt>Backend &amp; APIs</dt><dd>FastAPI · REST APIs · Celery · Redis</dd></div>
-        <div class="skill-line"><dt>Generative AI / ML / CV</dt><dd>LangChain · LangGraph · LlamaIndex · FLUX · SDXL · SD 3.5 · DiffSinger · ComfyUI · LoRA fine-tuning · YOLO-World (open-vocab detection) · speaker diarization · document OCR / multimodal parsing</dd></div>
-        <div class="skill-line"><dt>Frontend</dt><dd>React · Next.js · Vite · Electron</dd></div>
-        <div class="skill-line"><dt>Cloud &amp; DevOps</dt><dd>AWS · Replicate · Modal · Docker · Git · Vercel</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <!-- WRITING + READING -->
-  <section id="writing">
-    <div class="wrap">
-      <div class="cols">
-        <div>
-          <div class="sec-label"><span class="c">//</span> writing</div>
-          <h2 class="sec-title" style="margin-bottom:22px;">Writing</h2>
-          <div class="item">
-            <div class="sub">speech ai</div>
-            <h4>A Guide to Speaker Diarization</h4>
-            <p>A practical breakdown of identifying who spoke when in an audio stream.</p>
-            <p style="margin-top:8px;"><a class="arrow" href="https://medium.com/@amanhanspal05/guide-to-speaker-diarization-86e000ad1837" target="_blank" rel="noopener">Read ↗</a></p>
-          </div>
-          <div class="item">
-            <p><a class="arrow" href="https://medium.com/@amanhanspal05" target="_blank" rel="noopener">All writing on Medium ↗</a></p>
-          </div>
-        </div>
-        <div>
-          <div class="sec-label"><span class="c">//</span> reading</div>
-          <h2 class="sec-title" style="margin-bottom:22px;">Reading List</h2>
-          <p style="font-size:.9rem;color:var(--muted);margin:0 0 6px;">Papers I read, break down, and implement.</p>
-          <div class="item">
-            <p><a class="done" href="https://arxiv.org/pdf/1706.03762" target="_blank" rel="noopener">Attention Is All You Need</a> <span style="font-family:var(--font-mono);font-size:.72rem;color:var(--muted);">— 31 May '26</span></p>
-          </div>
-          <div class="item">
-            <p><a class="done" href="https://arxiv.org/pdf/2604.11177" target="_blank" rel="noopener">Do Thought Streams Matter? Reasoning in Gemini VLMs for Video Scene Understanding</a> <span style="font-family:var(--font-mono);font-size:.72rem;color:var(--muted);">— 4 May '26</span></p>
-          </div>
-          <div class="item">
-            <p><a class="arrow" href="https://github.com/aman-hanspal/research-papers" target="_blank" rel="noopener">Repo ↗</a></p>
-          </div>
-        </div>
-      </div>
+      <p class="more-line">Also: <a href="https://github.com/aman-hanspal/ReVision-AI" target="_blank" rel="noopener">ReVision AI</a> and <a href="https://github.com/aman-hanspal/Note-It" target="_blank" rel="noopener">Note·It</a> (VideoDB hackathons), <a href="https://github.com/aman-hanspal/VisionQuery" target="_blank" rel="noopener">VisionQuery</a>, <a href="https://github.com/aman-hanspal/siggraph-rag-aim" target="_blank" rel="noopener">SIGGRAPH RAG search</a>, <a href="https://github.com/aman-hanspal/facefusion/tree/config" target="_blank" rel="noopener">FaceFusion on Replicate</a>, <a href="https://civitai.com/user/hanspaa2017108" target="_blank" rel="noopener">LoRA models on CivitAI</a> and <a href="https://github.com/aman-hanspal/pinterest-scraper" target="_blank" rel="noopener">Pinterest Scraper</a>. <a class="arrow" href="https://github.com/aman-hanspal" target="_blank" rel="noopener">More on GitHub ↗</a></p>
     </div>
   </section>
 
@@ -643,7 +514,7 @@
         </div>
         <div>
           <div class="sec-label"><span class="c">//</span> extras</div>
-          <h2 class="sec-title" style="margin-bottom:22px;">Recognition</h2>
+          <h2 class="sec-title" style="margin-bottom:22px;">Honours</h2>
           <div class="item">
             <h4>AI Masterclass — Cohort 1</h4>
             <p>8-week intensive by Dr. Arjun Jain (Jan–Mar 2026). <a class="arrow" href="https://www.aimasterclass.in/ai-ready-course/cohort-1/c/60bdd4244205" target="_blank" rel="noopener">Certificate ↗</a></p>
@@ -669,8 +540,7 @@
       <div class="contact-box">
         <span class="p">➜ ~ </span>echo $CONTACT
         <span class="big">Let's build something.</span>
-        <div><span class="p">email</span> → <a href="mailto:amanhanspal05@yahoo.com">amanhanspal05@yahoo.com</a> | <a href="mailto:a.hanspal2002@gmail.com">a.hanspal2002@gmail.com</a></div>
-        <div><span class="p">phone</span> → <a href="tel:+919326766074">+91 93267 66074</a></div>
+        <div><span class="p">email</span> → <a href="mailto:a.hanspal2002@gmail.com">a.hanspal2002@gmail.com</a></div>
         <div><span class="p">social</span> →
           <a href="https://github.com/aman-hanspal" target="_blank" rel="noopener">github</a> ·
           <a href="https://www.linkedin.com/in/hanspaa2017108/" target="_blank" rel="noopener">linkedin</a> ·
@@ -688,8 +558,10 @@
       <a href="https://github.com/aman-hanspal" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/hanspaa2017108/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://medium.com/@amanhanspal05" target="_blank" rel="noopener">Medium</a>
+      <a href="https://x.com/han__ama" target="_blank" rel="noopener">X</a>
+      <a href="https://civitai.com/user/hanspaa2017108" target="_blank" rel="noopener">CivitAI</a>
     </div>
-    <span>type <b style="color:var(--accent);">help</b> in the terminal ↑</span>
+    <span>Last updated Jan 2027</span>
   </div>
 </footer>
 
@@ -749,107 +621,6 @@
     });
   }
 
-  /* ---------- category filter ---------- */
-  var fchips=[].slice.call(document.querySelectorAll("#filters .chip")),
-      cards=[].slice.call(document.querySelectorAll("#grid .proj"));
-  fchips.forEach(function(chip){
-    chip.addEventListener("click",function(){
-      fchips.forEach(function(c){c.setAttribute("aria-pressed","false");});
-      chip.setAttribute("aria-pressed","true");
-      var f=chip.dataset.filter;
-      cards.forEach(function(card){
-        card.hidden = !(f==="all" || card.dataset.cat===f);
-      });
-    });
-  });
-
-  /* ---------- terminal ---------- */
-  var history=document.getElementById("termHistory"),
-      body=document.getElementById("termBody"),
-      input=document.getElementById("termInput"),
-      term=document.getElementById("terminal");
-
-  var links={
-    github:"https://github.com/aman-hanspal",
-    linkedin:"https://www.linkedin.com/in/hanspaa2017108/",
-    medium:"https://medium.com/@amanhanspal05",
-    x:"https://x.com/han__ama",
-    twitter:"https://x.com/han__ama",
-    civitai:"https://civitai.com/user/hanspaa2017108",
-    research:"https://github.com/aman-hanspal/towards-reliable-text-based-video-search",
-    resume:"https://drive.google.com/file/d/1wINAcyV1whwqEWHD_ZSB-vKGnm0FFn9p/view?usp=drive_link"
-  };
-
-  function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
-  function scroll(){body.scrollTop=body.scrollHeight;}
-  function echo(cmd){
-    var d=document.createElement("div");
-    d.className="term-line term-echo";
-    d.innerHTML='<span class="p">➜ ~</span> '+esc(cmd);
-    history.appendChild(d);
-  }
-  function out(html){
-    var d=document.createElement("div");
-    d.className="term-line term-out";
-    d.innerHTML=html;
-    history.appendChild(d);
-  }
-
-  var commands={
-    help:function(){return 'available commands:\n  <span class="k">whoami</span>     short bio\n  <span class="k">ls</span>         list projects\n  <span class="k">experience</span> roles\n  <span class="k">skills</span>     tech stack\n  <span class="k">contact</span>    reach me\n  <span class="k">open</span> [x]   open github|linkedin|medium|x|civitai|research|resume\n  <span class="k">goto</span> [x]   jump to work|research|projects|hackathons|skills|writing|contact\n  <span class="k">clear</span>      clear the screen';},
-    whoami:function(){return 'Aman Hanspal — AI/ML Engineer.\nGenerative systems across image, video, audio & language.\nEx-Generative AI Researcher @ <span class="am">Aeos Labs</span>, Bengaluru.\nType <span class="k">ls</span> to see what I\'ve built.';},
-    experience:function(){return '<span class="am">RAIT, DY Patil University</span> · Navi Mumbai · Jul 2026 – present\nResearch Assistant\n  › reliable text-based video search · paper under review (Springer)\n\n<span class="am">Aeos Labs</span> · Bengaluru · May 2024 – Jan 2026\nGenerative AI Researcher\n  › multimodal pipelines: image, video, speech, automation\n  › PoCs across RAG, speech synthesis, document intelligence\n  › business requirements → deployable production systems';},
-    skills:function(){return '<span class="k">languages</span>  python · javascript · typescript · sql · html · css\n<span class="k">backend</span>    fastapi · rest apis · celery · redis\n<span class="k">ai/ml/cv</span>   langchain · langgraph · llamaindex · flux · sdxl · diffsinger · comfyui · lora · yolo-world · ocr\n<span class="k">frontend</span>   react · next.js · vite · electron\n<span class="k">cloud</span>      aws · replicate · modal · docker · git · vercel';},
-    contact:function(){return 'email  → <a href="mailto:amanhanspal05@yahoo.com">amanhanspal05@yahoo.com</a> | <a href="mailto:a.hanspal2002@gmail.com">a.hanspal2002@gmail.com</a>\nphone  → <a href="tel:+919326766074">+91 93267 66074</a>\nresume → <a href="'+links.resume+'" target="_blank" rel="noopener">drive.google.com ↗</a>';},
-    ls:function(){return 'machine-learning/   <span class="mut"># dubbing · voice synth · faceswap</span>\ncomputer-vision/    <span class="mut"># open-vocab video search</span>\nengineering/        <span class="mut"># macos app · rag · video search · ocr · oss</span>\ndiffusion-models/   <span class="mut"># films · image gen · loras</span>\n\n<span class="mut">14 projects across 4 domains — scroll to #projects ↓</span>\n<span class="mut">+ 2 hackathon builds → </span><span class="k">goto hackathons</span>';}
-  };
-  commands.projects=commands.ls;
-  commands.bio=commands.whoami;
-
-  function open(arg){
-    var k=(arg||"").toLowerCase();
-    if(links[k]){out('opening <span class="k">'+k+'</span> ↗');window.open(links[k],"_blank","noopener");}
-    else out('<span class="am">open:</span> unknown target "'+esc(arg||"")+'". try: github, linkedin, medium, x, civitai, research, resume');
-  }
-  function goto(arg){
-    var k=(arg||"").toLowerCase(), el=document.getElementById(k);
-    if(el){out('jumping to <span class="k">#'+k+'</span>');el.scrollIntoView({behavior:reduce?"auto":"smooth"});}
-    else out('<span class="am">goto:</span> no section "'+esc(arg||"")+'". try: work, research, projects, hackathons, skills, writing, contact');
-  }
-
-  function run(raw){
-    var cmd=raw.trim(); if(!cmd) return;
-    echo(cmd);
-    var parts=cmd.split(/\s+/), name=parts[0].toLowerCase(), arg=parts.slice(1).join(" ");
-    if(name==="clear"){history.innerHTML="";return;}
-    if(name==="open"){open(arg);return;}
-    if(name==="goto"||name==="cd"){goto(arg);return;}
-    if(name==="sudo"){out('<span class="am">nice try.</span> you already have root here 🙂');return;}
-    if(commands[name]){out(commands[name]());return;}
-    out('command not found: '+esc(name)+'  —  type <span class="k">help</span>');
-  }
-
-  input.addEventListener("keydown",function(e){
-    if(e.key==="Enter"){run(input.value);input.value="";scroll();}
-  });
-  term.addEventListener("click",function(e){ if(e.target.tagName!=="A") input.focus(); });
-
-  /* boot sequence */
-  var boot=[
-    {t:'<span class="mut">last login — welcome. this is an interactive shell.</span>'},
-    {t:'<span class="k">➜ ~</span> whoami',echo:true},
-    {run:'whoami'},
-    {t:'<span class="mut">type</span> <span class="k">help</span> <span class="mut">for commands.</span>'}
-  ];
-  function bootLine(i){
-    if(i>=boot.length){return;}
-    var step=boot[i];
-    if(step.run){out(commands[step.run]());}
-    else{ var d=document.createElement("div"); d.className="term-line term-out"; d.innerHTML=step.t; history.appendChild(d); }
-    scroll();
-    setTimeout(function(){bootLine(i+1);}, reduce?0:480);
-  }
-  setTimeout(function(){bootLine(0);}, reduce?0:400);
 })();
 </script>
 </body>
