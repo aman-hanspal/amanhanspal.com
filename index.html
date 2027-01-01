@@ -12,6 +12,7 @@
   :root{--bg:#ffffff;--text:#1a1a1a;--soft:#3a3a3a;--muted:#6b6b6b;--line:#e6e6e6}
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
+  html,body{overflow-x:hidden;max-width:100%}
   body{margin:0;background:var(--bg);color:var(--text);font:16.5px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
   main{max-width:680px;margin:0 auto;padding:72px 24px 48px}
   a{color:var(--text);text-decoration:underline;text-decoration-color:#c4c4c4;text-underline-offset:3px}
@@ -42,8 +43,9 @@
   dd{margin:0;color:var(--soft)}
   .plain{margin:12px 0 0;color:var(--soft)}
   footer{margin-top:56px;color:var(--muted);font-size:.86rem}
-  .visitors{margin-top:18px;width:100%}
-  .visitors > *{max-width:100% !important}
+  .visitors{margin-top:18px;width:100%;max-width:100%;overflow:hidden}
+  .visitors *{max-width:100% !important}
+  .visitors canvas,.visitors svg,.visitors img{height:auto}
   .visitors img,.visitors canvas{max-width:100%;height:auto}
   @media(max-width:560px){main{padding-top:44px}header img{width:96px;height:96px}.top{flex-direction:column;gap:0}dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:10px}}
 </style>
